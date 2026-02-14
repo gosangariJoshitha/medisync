@@ -2,7 +2,7 @@ import { initializeApp } from "firebase/app";
 import { getAuth } from "firebase/auth";
 import { getFirestore } from "firebase/firestore";
 
-const firebaseConfig = {
+export const firebaseConfig = {
   apiKey: "YOUR_FIREBASE_API_KEY",
   authDomain: "medisync-19.firebaseapp.com",
   projectId: "medisync-19",
